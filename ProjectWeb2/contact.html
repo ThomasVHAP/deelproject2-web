@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactPage</title>
+
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/general.css">
+    <link rel="stylesheet" href="./css/contact.css">    
+</head>
+<body>
+    <header>
+        <img src="./Assets/LogoStore.png" alt="LogoStore">
+        
+        <nav class="Navigatie">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./shop.html">WebShop</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="interactiveMap">
+            <figure><figcaption>Terra Cognita of Vylheia</figcaption></figure>
+        </div>
+        <div class="form">
+            <div class="pcTextBox">
+            <h2>Do You Have Questions?</h2>
+            <p>Do you seek answers that lie deeper than the surface? Cast your question here! The scribes of this place, guided by the wisdom of Starstone, will take your Clay Tablet into consideration and decipher the inscriptions.</p>
+        </div>
+            <div class="formItem">
+                <label for="name">Name
+                    <input type="text" name="name" id="name">
+                </label>
+            </div>
+            <div class="formItem">
+                <label for="email">E-mail
+                    <input type="email" name="email" id="email">
+                </label>
+            </div>
+            <div class="formItem">
+                <label for="contact">Who to Contact?
+                    <select name="contact" id="contact">
+                        <option value="merchant">The merchant</option>
+                        <option value="shopbuilder">Creator of the shop</option>
+                    </select>
+                </label>
+            </div>
+            <div class="formItem">
+                <label for="textarea">
+                    <textarea name="question" id="question" rows="5"></textarea>
+                </label>
+            </div>
+            <div class="formButton">
+                <button type="submit">Send Message</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="tradeMark">
+            <address>&copy; Bronze Age Webshop</address>
+        </div>        
+    </footer>    
+</body>
+</html>

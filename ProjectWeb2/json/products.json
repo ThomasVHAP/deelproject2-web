@@ -1,0 +1,80 @@
+[
+    {
+        "name": "Kracht van Sanhara",
+        "description": "Een grote, roodkleurige drank die je de kracht geeft van een uilenbeer.",
+        "specification": [
+            "Verhoogt fysieke kracht met 40% gedurende 1 uur",
+            "Smaakt licht bitter, met een vleugje honing",
+            "Gebrouwen uit vuurwortel en beenderextract",
+            "Alleen geschikt voor volwassen gebruikers",
+            "Magisch geladen: reageert op emotie"
+        ],
+        "backgroundImage": "Assets/Kracht_van_Sanhara_500x500.png",
+        "price": "16"
+    },
+    {
+        "name": "Genezing van Lunis",
+        "description": "Een klein, discreet groen drankje met een kruidige geur. Afhankelijk van de grootte geneest het kleine tot matige verwondingen.",
+        "specification": [
+            "Helpt bij wondgenezing en koorts",
+            "Beschikbaar in 3 maten (klein, normaal, groot)",
+            "Kleine versie werkt snel maar kortstondig",
+            "Grote versie herstelt ook lichte vergiftigingen",
+            "Vaak gebruikt door reizigers en priesteressen"
+        ],
+        "backgroundImage": "Assets/Genezing_van_Lunis_500x500.png",
+        "price": "7.25"
+    },
+    {
+        "name": "Licht van Soltharn",
+        "description": "Een vierkante fles die automatisch oplicht in donkere ruimtes. Ideaal voor grotten, ruïnes en onderaardse gangen.",
+        "specification": [
+            "Geeft 6 uur lang helder wit licht",
+            "Herlaadbaar via een zonnetempel van Soltharn",
+            "Bestand tegen water en stoten",
+            "Kan dienen als noodsignaal (flitsmodus)",
+            "Klein genoeg om aan een riem te hangen"
+        ],
+        "backgroundImage": "Assets/Licht_van_Soltharn_500x500.png",
+        "price": "41.50"
+    },
+    {
+        "name": "Tablet van Eo & En",
+        "description": "Een wetenschappelijke kleitablet over magie, fysica en de geestelijke wereld.",
+        "specification": [
+            "Geschreven in Miridanitisch (vertaling inbegrepen)",
+            "Behandelt 3 magische disciplines en 2 natuurkundige wetten",
+            "Gezocht door magiërs en onderzoekers",
+            "Uniek exemplaar, geen kopieën bekend",
+            "Verstevigd met beschermende rune-inscripties"
+        ],
+        "backgroundImage": "Assets/Tablet_van_Eo_En_500x500.png",
+        "price": "140.75"
+    },
+    {
+        "name": "Volledig Platenharnas van Phylakhoron",
+        "description": "Een harnas dat je bedekt van top tot teen, vervaardigd door de smeden van Phylakhoria. Beschouwd als het beste pantser in Daeva.",
+        "specification": [
+            "Gemaakt van ge-importeerd brons van het noorden",
+            "Weerstaat zowel fysieke als lichte magische aanvallen",
+            "Gewicht: 38 kg (relatief licht voor zijn bescherming)",
+            "Binnenkant gevoerd met zachtheidsgaren (comfort + isolatie)",
+            "Beperkte oplage, elk stuk genummerd"
+        ],
+        "backgroundImage": "Assets/Phylakhoron_Harnas_500x500.png",
+        "price": "51.25"
+    },
+    {
+        "name": "Khopesh van het Zonnevolk",
+        "description": "Een zeldzaam krom zwaard afkomstig van het Slangevolk uit Sekhet.",
+        "specification": [
+            "Gemaakt van Arseen koper (giftig)",
+            "Gebogen lemmet voor maximale snijkracht",
+            "Ritueel wapen versterkt tegen ondoden",
+            "Balans: perfect voor snelle, slingerende aanvallen",
+            "Wordt geleverd met handgesneden schede"
+        ],
+        "backgroundImage": "Assets/Khopesh_van_het_Zonnevolk_500x500.png",
+        "price": "46"
+    }
+]

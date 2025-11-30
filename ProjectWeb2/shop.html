@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webshop Vylheia Storepage</title>
+
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/general.css">
+    <link rel="stylesheet" href="./css/shop.css">
+
+    <script type="module" src="./Script/shop&wishlist.js"></script>
+</head>
+
+<body>
+    <header>
+        <img src="./Assets/LogoStore.png" alt="LogoStore">
+
+        <nav class="Navigatie">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./shop.html">WebShop</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <aside>
+            <div id="product-list">
+                <h2>Favorites</h2>
+
+                <div id="wishListContainer">
+                </div>
+                <button id="wishListButton"></button>
+            </div>
+
+            <div id="product-list">
+                <h2>Shopping cart</h2>
+                <div id="ShoppingCartContainer">
+                </div>
+                <button id="ShoppingCartButton"></button>
+            </div>
+        </aside>
+        <div id="product-grid" class="shop-container">
+        </div>
+    </main>
+    <div class="tradeMark">
+        <address>&copy; Bronze Age Webshop</address>
+    </div>
+</body>
+
+</html>

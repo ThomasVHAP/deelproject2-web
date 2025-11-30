@@ -1,0 +1,147 @@
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;    
+}
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; 
+}
+
+/* Everything from the main */
+
+.interactiveMap {
+    background: url(../Assets/Vylheia_Political.png);
+    height: 340px;
+    width: 340px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-position: 0% 100%;
+    margin-top: 10px;
+    animation: 5s;
+
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: end; 
+}
+.interactiveMap:hover {
+    background-image: url('../Assets/Vylheia_Cities.png');
+    height: 340px;
+    width: 340px;
+    margin-top: 10px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    background-size: 700%; 
+    background-position: 27% 50%;
+}
+figcaption {
+    background-color: beige;
+    border-radius: 50px;
+    text-align: end;
+    justify-self: end;
+    padding: 5px;  
+}
+.pcTextBox {display: none;}
+.form{width: 300px; height: 300px;}
+.form, .formItem, .pcTextBox {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; 
+
+    border-radius: 20px;    
+}
+.formItem{
+    border: solid 2px grey;
+    width: 100%;
+    padding: 10px;
+    margin: 5px;
+}
+.formButton {
+    border: solid 2px grey;
+    width: 50%;
+    padding: 10px;
+    margin: 5px;
+    text-align: center;
+}
+
+/* Everything from the footer */
+
+footer {
+    margin: 20px;
+}
+
+/* Everything from the difference sizes */
+
+@media screen and (min-width: 668px) {
+.interactiveMap {
+    background: url(../Assets/Vylheia_Political.png);
+    min-height: 600px;
+    min-width: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-position: 0% 100%;
+    margin-top: 10px;
+    animation: 5s;
+}
+.interactiveMap:hover {
+    background-image: url('../Assets/Vylheia_Cities.png');
+    min-height: 600px;
+    min-width: 600px;
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 10px;
+    background-size: 700%; 
+    background-position: 27% 50%;
+}
+.form{width: 500px; height: auto;}
+}
+
+@media screen and (min-width: 1040px) {
+    main {
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    justify-content: center;   
+}
+.interactiveMap {
+    background: url(../Assets/Vylheia_Political.png);
+    min-height: 600px;
+    min-width: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-position: 0% 100%;
+    margin-top: 10px;
+    animation: 5s;
+}
+.interactiveMap:hover {
+    background-image: url('../Assets/Vylheia_Cities.png');
+    min-height: 600px;
+    min-width: 600px;
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 10px;
+    background-size: 700%; 
+    background-position: 27% 50%;
+}
+.form{width: 500px; height: auto; margin-left: 20px;}
+.pcTextBox {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    justify-content: center;
+}
+.pcTextBox, h2, p {margin: 10px;}
+}
